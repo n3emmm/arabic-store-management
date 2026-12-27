@@ -1,8 +1,16 @@
 # Arabic Store Management
 
-A family store takes orders online and through direct messages. I built a mobile-first Arabic app so the owner can check stock, agree on a price and record a sale from the same screen sequence.
+A family store takes orders online and by message. The Arabic mobile view brings stock, negotiated prices and completed sales together. Screenshots use synthetic examples.
 
-![Arabic store dashboard with synthetic data](assets/cover.png)
+![Synthetic dashboard](assets/screenshots/dashboard.png)
+
+## View the demo
+
+Open the [guided demo](docs/DEMO.md). This portfolio repository contains screenshots and engineering notes. The private application and store database are excluded.
+
+## Verification scope
+
+Verified the published evidence against its SHA-256 manifest. [Historical tests](TESTS.md) describe a separate environment. Current deployment status was not checked.
 
 **Deployed family business system** · [Product tour](docs/DEMO.md) · [Architecture](ARCHITECTURE.md) · [Verification](TESTS.md)
 
